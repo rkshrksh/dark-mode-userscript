@@ -6,8 +6,12 @@ Adds a floating toggle to manually enable a smart dark mode theme per-website.
 
 - **Opt-in Dark Mode**: Manually enable dark mode per domain; the script remembers your preference.
 - **Smart Inversion**: Inverts colors on the page while keeping media elements (images, videos, iframes) in their original, correct colors.
+- **Native OS Controls**: Tells the browser to natively use dark dropdowns, input fields, and scrollbars alongside the page content.
 - **Floating Toggle**: A simple floating button (`☀️` / `🌙`) at the bottom right of the screen lets you quickly toggle dark mode on or off for the current site.
-- **No Flicker**: Applies dark mode immediately on page load (`@run-at document-start`) to prevent the bright white flash.
+- **Customizable Position**: Right-click the toggle button to move it to any of the four corners of the screen (stored per-site).
+- **Smooth Transitions**: Toggling dark mode animates smoothly rather than harshly flashing the screen.
+- **No Flicker**: Applies dark mode immediately on page load (`@run-at document-start`) to prevent bright white flashes.
+- **SPA Resilient**: Uses a robust `MutationObserver` alongside history API patches to maintain the extension's functionality across complex Single Page Application navigations.
 
 ## Installation
 
